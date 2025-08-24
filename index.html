@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Enquête PROLOG – Interface Web</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1>Enquête – PROJET IA</h1>
+      <p class="subtitle">Choisis un suspect et un type de crime, puis lance l'analyse.</p>
+    </header>
+    <section class="card">
+      <form id="analyse-form">
+        <label>Suspect <select id="suspect"></select></label>
+        <label>Crime <select id="crime"></select></label>
+        <button type="submit">Analyser</button>
+      </form>
+    </section>
+    <section class="card" id="resultat" hidden>
+      <h2>Résultat</h2>
+      <p>Suspect: <span id="out-suspect"></span></p>
+      <p>Crime: <span id="out-crime"></span></p>
+      <p>Verdict: <span id="out-verdict"></span></p>
+      <ul id="out-preuves"></ul>
+    </section>
+    <script src="app.js"></script>
+  </main>
+</body>
+</html>
